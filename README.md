@@ -2,9 +2,9 @@
 
 **v1.0 · PSP / PPSSPP · Порт от [darksharky10](https://github.com/darksharky10)**
 
-[English guide](README.en.md) · [Five Nights at Freddy's 1 PSP](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP)
+[Релиз v1.0 (исходный код)](https://github.com/darksharky10/Five-Nights-at-Freddys-2-PSP/releases/tag/v1.0) · [English guide](README.en.md) · [Five Nights at Freddy's 1 PSP](https://github.com/darksharky10/Five-Nights-at-Freddys-1-PSP)
 
-Неофициальная фанатская адаптация для PSP. Проект рассчитан на экран 480×272 и управление кнопками консоли.
+Неофициальная фанатская адаптация для PSP. Проект рассчитан на экран 480×272 и управление кнопками консоли. Музыка при выборе игры в XMB отключена.
 
 > Игра содержит вспышки света, громкие звуки и резкие скримеры.
 

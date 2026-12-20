@@ -2,9 +2,9 @@
 
 **v1.0 · PSP / PPSSPP · Port by [darksharky10](https://github.com/darksharky10)**
 
-[Русская версия](README.md)
+[v1.0 source release](https://github.com/darksharky10/Five-Nights-at-Freddys-2-PSP/releases/tag/v1.0) · [Русская версия](README.md)
 
-An unofficial PSP fan project. The display is 480×272, with native handheld controls.
+An unofficial PSP fan project. The display is 480×272, with native handheld controls. XMB preview music is disabled.
 
 ## Building and installation
 
